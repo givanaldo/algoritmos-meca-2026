@@ -1,5 +1,4 @@
 #include <stdio.h>
-
 int main() {
     float temperatura;
     printf("Temperatura: ");
@@ -10,7 +9,6 @@ int main() {
     else {
         printf("Condicao normal.");
     }
-
     return 0;
 }
 
